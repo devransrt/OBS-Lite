@@ -14,6 +14,19 @@
 - **OBS-style Image & Camera (PiP) Overlays:** WIC PNG/JPG overlays and Media Foundation webcam capture with drag-and-resize on the preview canvas.
 - **Built-in DirectShow Virtual Camera:** `1280x720 @ 30 FPS` virtual camera (`OBS-Lite Virtual Camera`).
 
+## OBS-Lite vs Traditional Recorders
+
+| Metric | **OBS-Lite v2.3** | Traditional Recorders (e.g. OBS Studio) |
+| :--- | :--- | :--- |
+| **Portable `.exe` size** | **~1.8 MB** (`1.2 MB` installer) | ~120–150+ MB installer (~350+ MB installed) |
+| **External dependencies** | **None** (native Win32 + D3D11) | Multiple DLLs, runtime & plugin packs |
+| **Capture pipeline** | **Zero-copy GPU** (`DXGI` / `WGC` + `D3D11`) | General-purpose multi-layer pipeline |
+| **Background console window** | **None** (zero CMD) | Optional / varies |
+| **Built-in Virtual Camera** | **Included** (`1280x720 @ 30 FPS` DirectShow) | Included |
+| **Studio Audio DSP** | **Included** (WASAPI + Broadcast DSP) | Requires plugins / filters |
+
+> *Note: Sizes reflect the actual `OBS-Lite v2.3.0` release binaries; traditional recorder figures are typical public installer ranges.*
+
 ## Build
 
 ```powershell
