@@ -14,6 +14,28 @@
 - **OBS-style Image & Camera (PiP) Overlays:** WIC PNG/JPG overlays and Media Foundation webcam capture with drag-and-resize on the preview canvas.
 - **Built-in DirectShow Virtual Camera:** `1280x720 @ 30 FPS` virtual camera (`OBS-Lite Virtual Camera`).
 
+## Screenshots
+
+| Dark Theme | Light Theme |
+| :---: | :---: |
+| ![Dark Theme](screenshots/main_ui_dark.png) | ![Light Theme](screenshots/main_ui_light.png) |
+
+| Welcome Screen | Video & 4K Settings |
+| :---: | :---: |
+| ![Welcome Screen](screenshots/welcome_screen.png) | ![Video 4K Settings](screenshots/settings_video_4k.png) |
+
+| Studio Audio DSP | Global Hotkeys |
+| :---: | :---: |
+| ![Studio Audio](screenshots/settings_studio_audio.png) | ![Hotkeys](screenshots/settings_hotkeys.png) |
+
+| Virtual Devices | Stats Window |
+| :---: | :---: |
+| ![Virtual Devices](screenshots/settings_virtual_devices.png) | ![Stats](screenshots/stats_window.png) |
+
+| Installer Wizard |
+| :---: |
+| ![Installer Wizard](screenshots/installer_wizard.png) |
+
 ## OBS-Lite vs Traditional Recorders
 
 | Metric | **OBS-Lite v2.3** | Traditional Recorders (e.g. OBS Studio) |
