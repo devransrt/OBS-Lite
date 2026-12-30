@@ -1,0 +1,4 @@
+#define IDI_APPICON 101
+
+IDI_APPICON ICON "..\\resources\\app.ico"
+1 24 "..\\resources\\app.manifest"

@@ -1,0 +1,6 @@
+#define IDI_APPICON 101
+#define IDR_PAYLOAD 201
+
+IDI_APPICON ICON "..\\resources\\app.ico"
+IDR_PAYLOAD RCDATA "payload.lzms"
+1 24 "..\\resources\\app.manifest"

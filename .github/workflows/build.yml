@@ -1,0 +1,37 @@
+name: Build OBS-Lite (Windows x64)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build OBS-Lite.exe, OBS-Lite-VCam.dll and OBS-Lite-Setup.exe
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File "installer\build_installer.ps1"
+
+      - name: Run headless self-tests (Audio DSP)
+        shell: powershell
+        run: |
+          $pA = Start-Process -FilePath "build\OBS-Lite.exe" -ArgumentList @("--self-test-audio") -Wait -PassThru
+          if ($pA.ExitCode -ne 0) { exit $pA.ExitCode }
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: OBS-Lite-v2.1-win64
+          path: |
+            build/OBS-Lite.exe
+            build/OBS-Lite-Setup.exe
+            build/OBS-Lite-VCam.dll
+            build/Uninstall.exe

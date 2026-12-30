@@ -1,0 +1,6 @@
+#define IDI_APPICON 101
+#define IDR_VCAM_DLL 201
+
+IDI_APPICON ICON "app.ico"
+1 24 "app.manifest"
+IDR_VCAM_DLL RCDATA "..\\build\\OBS-Lite-VCam.dll"

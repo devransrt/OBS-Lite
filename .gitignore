@@ -1,0 +1,17 @@
+build/
+out/
+.vs/
+*.exe
+*.dll
+*.obj
+*.res
+*.pdb
+*.lib
+*.exp
+*.lzms
+*.ilk
+*.mp4
+*.mkv
+*.png~
+installer/payload.lzms
+Temp/
